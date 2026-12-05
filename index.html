@@ -5,7 +5,23 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Trade With Sudharshan — Market Learning Hub</title>
 
-  <!-- Meta Pixel Code --> <script> !function(f,b,e,v,n,t,s) {if(f.fbq)return;n=f.fbq=function(){n.callMethod? n.callMethod.apply(n,arguments):n.queue.push(arguments)}; if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0'; n.queue=[];t=b.createElement(e);t.async=!0; t.src=v;s=b.getElementsByTagName(e)[0]; s.parentNode.insertBefore(t,s)}(window, document,'script', 'https://connect.facebook.net/en_US/fbevents.js'); fbq('init', '4544805602460338'); fbq('track', 'PageView'); </script> <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=4544805602460338&ev=PageView&noscript=1" /></noscript> <!-- End Meta Pixel Code -->
+  <!-- Meta Pixel Code -->
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '4544805602460338');
+    fbq('track', 'PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=4544805602460338&ev=PageView&noscript=1"
+  /></noscript>
+  <!-- End Meta Pixel Code -->
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -48,41 +64,49 @@
       border: 1px solid var(--border);
       box-shadow: 0 20px 45px rgba(15, 23, 42, 0.08);
       overflow: hidden;
+      padding: 26px 20px 22px;
+      text-align: center;
     }
 
-    /* Top Image Banner Section (GitHub image yahan add hogi) */
-    .media-wrap {
-      position: relative;
-      width: 100%;
-      aspect-ratio: 16 / 10;
-      background: #dbeafe;
-      overflow: hidden;
+    /* Circular Profile Pic Section */
+    .profile-section {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      margin-bottom: 16px;
     }
 
-    .media-wrap img {
+    .avatar-ring {
+      width: 104px;
+      height: 104px;
+      border-radius: 50%;
+      padding: 3px;
+      background: linear-gradient(135deg, var(--accent), #60a5fa);
+      box-shadow: 0 10px 24px rgba(29, 78, 216, 0.18);
+      margin-bottom: 12px;
+    }
+
+    .avatar-ring img {
       width: 100%;
       height: 100%;
+      border-radius: 50%;
       object-fit: cover;
       display: block;
+      background: #dbeafe;
+      border: 3px solid #ffffff;
     }
 
     .badge {
-      position: absolute;
-      top: 12px;
-      left: 12px;
-      background: rgba(15, 23, 42, 0.78);
-      backdrop-filter: blur(8px);
-      color: #ffffff;
+      display: inline-block;
+      background: var(--accent-soft);
+      border: 1px solid #dbeafe;
+      color: var(--accent);
       font-size: 11px;
       font-weight: 700;
       letter-spacing: 0.08em;
       text-transform: uppercase;
-      padding: 6px 12px;
+      padding: 5px 12px;
       border-radius: 999px;
-    }
-
-    .content {
-      padding: 22px 20px 20px;
     }
 
     .kicker {
@@ -90,12 +114,12 @@
       font-weight: 700;
       letter-spacing: 0.1em;
       text-transform: uppercase;
-      color: var(--accent);
+      color: var(--muted);
       margin-bottom: 6px;
     }
 
     h1 {
-      font-size: 26px;
+      font-size: 25px;
       line-height: 1.18;
       font-weight: 800;
       letter-spacing: -0.02em;
@@ -108,13 +132,13 @@
     }
 
     .subtitle {
-      font-size: 14px;
+      font-size: 13.5px;
       line-height: 1.55;
       color: var(--muted);
       margin-bottom: 18px;
     }
 
-    /* 3 Compact Learning Highlights */
+    /* 3 Compact Educational Highlights */
     .highlights {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
@@ -189,48 +213,50 @@
 </head>
 <body>
   <main class="card">
+
     <!-- =====================================================
-         GITHUB IMAGE SECTION:
-         Apni image file ko GitHub repo me "banner.jpg" naam se
-         upload karein (jahan index.html hai usi folder me).
-         Agar file ka naam alag ho to neeche src="..." badal dein.
+         PROFILE IMAGE SECTION (GITHUB .JPG / .PNG):
+         Apni photo ko GitHub repo me "profile.jpg" ya "profile.png"
+         naam se upload karein (jahan index.html hai usi folder me).
+         Agar file .png hai to neeche src="profile.png" kar dein.
          ===================================================== -->
-    <div class="media-wrap">
-      <img src="banner.jpg" alt="Sudharshan Market Learning" />
-      <span class="badge">Educational Hub</span>
+    <div class="profile-section">
+      <div class="avatar-ring">
+        <img src="sudarshan.jpg" alt="Sudharshan Education Profile" />
+      </div>
+      <span class="badge">Market Education Hub</span>
     </div>
 
-    <div class="content">
-      <div class="kicker">Learn • Analyse • Grow</div>
-      <h1>Trade With <span>Sudharshan</span></h1>
-      <p class="subtitle">
-        Understand market structure, chart concepts, and structured learning habits — one step at a time.
-      </p>
+    <div class="kicker">Learn • Study • Practice</div>
+    <h1>Learn With <span>Sudharshan</span></h1>
+    <p class="subtitle">
+      Build strong fundamentals in market concepts, chart reading basics, and disciplined study habits — one lesson at a time.
+    </p>
 
-      <div class="highlights">
-        <div class="tile">Market<br />Analysis</div>
-        <div class="tile">Chart<br />Concepts</div>
-        <div class="tile">Learning<br />Community</div>
-      </div>
-
-      <a
-        class="cta-btn"
-        href="https://t.me/+Mv7QJvYWcPVmMmE1"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        <svg viewBox="0 0 24 24" aria-hidden="true">
-          <path d="M21.94 3.46a1 1 0 0 0-1.05-.17L2.62 10.6a1 1 0 0 0 .06 1.88l4.74 1.58 1.84 5.52a1 1 0 0 0 1.66.4l2.74-2.74 4.54 3.34a1 1 0 0 0 1.56-.58l3.2-15.44a1 1 0 0 0-1.02-1.1ZM9.4 13.7l8.2-6.1-6.52 7.45-.58 2.66-1.1-4.01Z"/>
-        </svg>
-        Join Learning Channel
-      </a>
-
-      <div class="disclaimer">
-        For educational purposes only. Market participation involves risk and no profits or returns are guaranteed.
-      </div>
-
-      <div class="footer-note">Learn Smart • Stay Consistent</div>
+    <div class="highlights">
+      <div class="tile">Market<br />Basics</div>
+      <div class="tile">Chart<br />Study</div>
+      <div class="tile">Learning<br />Community</div>
     </div>
+
+    <a
+      class="cta-btn"
+      href="https://t.me/+Mv7QJvYWcPVmMmE1"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M21.94 3.46a1 1 0 0 0-1.05-.17L2.62 10.6a1 1 0 0 0 .06 1.88l4.74 1.58 1.84 5.52a1 1 0 0 0 1.66.4l2.74-2.74 4.54 3.34a1 1 0 0 0 1.56-.58l3.2-15.44a1 1 0 0 0-1.02-1.1ZM9.4 13.7l8.2-6.1-6.52 7.45-.58 2.66-1.1-4.01Z"/>
+      </svg>
+      Join Educational Channel
+    </a>
+
+    <div class="disclaimer">
+      Strictly for educational and learning purposes only. No financial advice, signals, or guaranteed outcomes are provided.
+    </div>
+
+    <div class="footer-note">Learn Smart • Stay Consistent</div>
+
   </main>
 </body>
 </html>
