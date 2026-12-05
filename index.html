@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Trade With Sudharshan — Market Learning Hub</title>
+
+  <!-- Meta Pixel Code --> <script> !function(f,b,e,v,n,t,s) {if(f.fbq)return;n=f.fbq=function(){n.callMethod? n.callMethod.apply(n,arguments):n.queue.push(arguments)}; if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0'; n.queue=[];t=b.createElement(e);t.async=!0; t.src=v;s=b.getElementsByTagName(e)[0]; s.parentNode.insertBefore(t,s)}(window, document,'script', 'https://connect.facebook.net/en_US/fbevents.js'); fbq('init', '4544805602460338'); fbq('track', 'PageView'); </script> <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=4544805602460338&ev=PageView&noscript=1" /></noscript> <!-- End Meta Pixel Code -->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg: #f2f5fa;
+      --card: #ffffff;
+      --ink: #0f172a;
+      --muted: #475569;
+      --accent: #1d4ed8;
+      --accent-dark: #1e40af;
+      --accent-soft: #eff6ff;
+      --border: #e2e8f0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: radial-gradient(circle at top, #e6eefc 0%, var(--bg) 55%);
+      color: var(--ink);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+
+    .card {
+      width: 100%;
+      max-width: 400px;
+      background: var(--card);
+      border-radius: 24px;
+      border: 1px solid var(--border);
+      box-shadow: 0 20px 45px rgba(15, 23, 42, 0.08);
+      overflow: hidden;
+    }
+
+    /* Top Image Banner Section (GitHub image yahan add hogi) */
+    .media-wrap {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      background: #dbeafe;
+      overflow: hidden;
+    }
+
+    .media-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .badge {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      background: rgba(15, 23, 42, 0.78);
+      backdrop-filter: blur(8px);
+      color: #ffffff;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 6px 12px;
+      border-radius: 999px;
+    }
+
+    .content {
+      padding: 22px 20px 20px;
+    }
+
+    .kicker {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+
+    h1 {
+      font-size: 26px;
+      line-height: 1.18;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+      margin-bottom: 10px;
+    }
+
+    h1 span {
+      color: var(--accent);
+    }
+
+    .subtitle {
+      font-size: 14px;
+      line-height: 1.55;
+      color: var(--muted);
+      margin-bottom: 18px;
+    }
+
+    /* 3 Compact Learning Highlights */
+    .highlights {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin-bottom: 20px;
+    }
+
+    .tile {
+      background: var(--accent-soft);
+      border: 1px solid #dbeafe;
+      border-radius: 12px;
+      padding: 10px 6px;
+      text-align: center;
+      font-size: 11.5px;
+      font-weight: 600;
+      color: #1e3a8a;
+      line-height: 1.3;
+    }
+
+    /* Telegram CTA Button */
+    .cta-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      width: 100%;
+      padding: 15px 18px;
+      background: linear-gradient(135deg, var(--accent), var(--accent-dark));
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 15px;
+      font-weight: 700;
+      border-radius: 14px;
+      box-shadow: 0 10px 24px rgba(29, 78, 216, 0.28);
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .cta-btn:active {
+      transform: scale(0.98);
+    }
+
+    .cta-btn svg {
+      width: 18px;
+      height: 18px;
+      fill: currentColor;
+      flex-shrink: 0;
+    }
+
+    /* Clear Meta-Friendly Disclaimer */
+    .disclaimer {
+      margin-top: 16px;
+      padding: 10px 12px;
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      font-size: 11.5px;
+      line-height: 1.45;
+      color: #64748b;
+      text-align: center;
+    }
+
+    .footer-note {
+      margin-top: 12px;
+      text-align: center;
+      font-size: 10.5px;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      color: #94a3b8;
+      text-transform: uppercase;
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <!-- =====================================================
+         GITHUB IMAGE SECTION:
+         Apni image file ko GitHub repo me "banner.jpg" naam se
+         upload karein (jahan index.html hai usi folder me).
+         Agar file ka naam alag ho to neeche src="..." badal dein.
+         ===================================================== -->
+    <div class="media-wrap">
+      <img src="banner.jpg" alt="Sudharshan Market Learning" />
+      <span class="badge">Educational Hub</span>
+    </div>
+
+    <div class="content">
+      <div class="kicker">Learn • Analyse • Grow</div>
+      <h1>Trade With <span>Sudharshan</span></h1>
+      <p class="subtitle">
+        Understand market structure, chart concepts, and structured learning habits — one step at a time.
+      </p>
+
+      <div class="highlights">
+        <div class="tile">Market<br />Analysis</div>
+        <div class="tile">Chart<br />Concepts</div>
+        <div class="tile">Learning<br />Community</div>
+      </div>
+
+      <a
+        class="cta-btn"
+        href="https://t.me/+Mv7QJvYWcPVmMmE1"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M21.94 3.46a1 1 0 0 0-1.05-.17L2.62 10.6a1 1 0 0 0 .06 1.88l4.74 1.58 1.84 5.52a1 1 0 0 0 1.66.4l2.74-2.74 4.54 3.34a1 1 0 0 0 1.56-.58l3.2-15.44a1 1 0 0 0-1.02-1.1ZM9.4 13.7l8.2-6.1-6.52 7.45-.58 2.66-1.1-4.01Z"/>
+        </svg>
+        Join Learning Channel
+      </a>
+
+      <div class="disclaimer">
+        For educational purposes only. Market participation involves risk and no profits or returns are guaranteed.
+      </div>
+
+      <div class="footer-note">Learn Smart • Stay Consistent</div>
+    </div>
+  </main>
+</body>
+</html>
